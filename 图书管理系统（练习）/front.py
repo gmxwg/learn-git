@@ -6,6 +6,7 @@ import pandas as pd
 
 API_URL = "http://127.0.0.1:8000"
 
+# 这是后续备注，表面这是我对该项目的更新
 if "logined" not in st.session_state:
     tab1,tab2 = st.tabs(["登录","注册"])
     with tab1:
